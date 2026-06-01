@@ -1,0 +1,4 @@
+ipykernel
+scikit-learn
+streamlit
+matplotlib
